@@ -1,7 +1,7 @@
 ### Creating a bot(s)
 **You must repeat this step for each server you wish to track.**
 
-First, navigate to [Discord's Developer Portal](https://discord.com/developers/applications), and create a new Application by selecting `New Application` in the top right of the page, and give you application a name:
+First, navigate to [Discord's Developer Portal](https://discord.com/developers/applications), and create a new Application by selecting `New Application` in the top right of the page, and give your application a name:
 
 ![image](https://user-images.githubusercontent.com/24533882/189507820-b4a7fd79-5492-488c-b472-e6766a5b2b3d.png)
 
@@ -9,7 +9,7 @@ After you have created an Application for your discord bot, you will need to nav
 
 ![image](https://user-images.githubusercontent.com/24533882/189507881-cc8a7990-a40f-4003-80f7-e64b81cdbab5.png)
 
-After you have created your bot and named it, you will need to copy the bots `Token` into your config by replacing `DiscordTokenHere` with your bots token.
+After you have created your bot and named it, you will need to copy the bot's `Token` into your config by replacing `DiscordTokenHere` with your bots token.
 
 **Please note: If you don't see a token, and only see a `Reset Token` button. You may need to reset the token to get it to show.
 
