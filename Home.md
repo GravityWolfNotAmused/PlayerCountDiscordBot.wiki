@@ -18,10 +18,10 @@
 
 The purpose of this bot is to provide a one-stop shop for hosting many different bots to display player counts in your Discord community. As time has moved forward, the bot has grown into a multiple support platform that can get your player counts for more than just Steam, and as we continue into the future that will also continue.
 
-#### Looking to download?
+### Looking to download?
 
 If you wish to download our current stable release, please visit [here](https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/releases/latest).
 
-#### Looking for help?
+### Looking for help?
 
 [Join my discord!](https://discord.gg/meBtwthmmD)
