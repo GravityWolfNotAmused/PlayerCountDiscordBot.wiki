@@ -12,7 +12,7 @@
 
 [![Artifact](https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/actions/workflows/dotnet.yml/badge.svg?branch=dev)](https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/actions/workflows/dotnet.yml)
 
-The purpose of this bot is to provide a one-stop shop for hosting many different bots to display player counts in your Discord community. As time has moves forward, the bot has grown into a multiple support platform that can get your player counts for more than just Steam, and as we continue into the future that will also continue.
+The purpose of this bot is to provide a one-stop shop for hosting many different bots to display player counts in your Discord community. As time has moved forward, the bot has grown into a multi-support platform that can get your player counts for more games than Steam supports, and as we continue into the future that will also continue.
 
 ### Looking to download?
 
