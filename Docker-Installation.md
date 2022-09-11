@@ -73,7 +73,7 @@ Container images are configured with help of those variables.
 
 To declare Multiple bots in docker separate values in `BOT_NAMES`, `BOT_PUBADDRESSES`, `BOT_PORTS`, `BOT_DISCORD_TOKENS`, `BOT_STATUSES`, `BOT_PROVIDERTYPES`, and `BOT_USENAMETAGS` with `;` 
  
-#### Examples:
+#### Examples
   One bot:
    `BOT_NAMES='Bot1'`
   
