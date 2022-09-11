@@ -9,7 +9,7 @@ In order to get a Steam API key, you will need a domain to link it to. Trying lo
 
 ![image](https://user-images.githubusercontent.com/24533882/188550022-53db7967-ba8d-4100-b258-c81dc67514ca.png)
 
-# Getting a Battle Metrics Key
+#### Getting a Battle Metrics Key
 In order to get a Battle Metrics API Key, you will need to visit [here](https://www.battlemetrics.com/developers), and generate an api token. After you must replace `Here` with your Battle Metrics API Key.
 
 ![image](https://user-images.githubusercontent.com/24533882/188550180-070db933-0db9-45bd-bd17-caaf03ffc00c.png)
