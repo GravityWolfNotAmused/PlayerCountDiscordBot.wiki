@@ -1,5 +1,3 @@
-# Welcome to the Player Count Bot wiki!
-
 [![Discord Shield](https://discordapp.com/api/guilds/824404335105933382/widget.png?style=shield)](https://discord.gg/meBtwthmmD)
 
 ### Release Information
