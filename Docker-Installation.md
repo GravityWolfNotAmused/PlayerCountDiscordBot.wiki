@@ -86,6 +86,12 @@ To declare Multiple bots in docker separate values in `BOT_NAMES`, `BOT_PUBADDRE
  Example:
   `BOT_APPLICATION_VARIABLES='SteamAPIKey,34124124123rfwer1424124124;BattleMetricsKey,24124124124rwefwrgery5323423412312'`
 
+For a single key-value pair, you do **NOT** need to use a semi-colon seperator.
+ Example:
+  `BOT_APPLICATION_VARIABLES='SteamAPIKey,34124124123rfwer1424124124'`
+
+For an instance where you do not require any tokens for the bot, remove the lin that states: `BOT_APPLICATION_VARIABLES`
+
 ##### Application Variables
 **Please note: This is an example of format without data not specific data, so provider types, address, and more may not be correct.**
 
@@ -93,8 +99,6 @@ To declare Multiple bots in docker separate values in `BOT_NAMES`, `BOT_PUBADDRE
 |----|----|
 |SteamAPIKey|Your API Key from [here](https://steamcommunity.com/dev/apikey).|
 |BattleMetricsKey| Your API Key from [here](https://www.battlemetrics.com/developers).|
-
-Please take note of how each variable has two separators. If you have more than one token, each one will be separated by a semi-colon. If you only have one token then you will not need an ending semi-colon. So one variable will be `name,value` and multi-value will be: `name1,value1;name2,value2`.
 
 ##### **With Steam and Battle Metrics:**
 ```yaml
