@@ -35,7 +35,7 @@ There are two ways to deploy bots with Docker.
  4. Open terminal in a location of `docker-compose.yml` file and type `docker-compose up`
  5. Press Enter
 
-#### Docker Commandline
+### Docker Commandline
 
  1. Open Terminal
  2. Type:
