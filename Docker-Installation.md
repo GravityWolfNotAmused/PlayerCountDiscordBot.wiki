@@ -74,6 +74,7 @@ Container images are configured with help of those variables.
 To declare Multiple bots in docker separate values in `BOT_NAMES`, `BOT_PUBADDRESSES`, `BOT_PORTS`, `BOT_DISCORD_TOKENS`, `BOT_STATUSES`, `BOT_PROVIDERTYPES`, and `BOT_USENAMETAGS` with `;` 
  
 #### Examples
+##### Multi and Single Variables
   One bot:
    `BOT_NAMES='Bot1'`
   
@@ -84,11 +85,36 @@ To declare Multiple bots in docker separate values in `BOT_NAMES`, `BOT_PUBADDRE
 
  Example:
   `BOT_APPLICATION_VARIABLES='SteamAPIKey,34124124123rfwer1424124124;BattleMetricsKey,24124124124rwefwrgery5323423412312'`
-  
-**For those not using steam and/or Battle Metrics use the following in your docker compose:**
+
+##### Application Variables
 **Please note: This is an example of format without data not specific data, so provider types, address, and more may not be correct.**
 
-**Without Battle Metrics:**
+| Name | Value |
+|----|----|
+|SteamAPIKey|Your API Key from [here](https://steamcommunity.com/dev/apikey).|
+|BattleMetricsKey| Your API Key from [here](https://www.battlemetrics.com/developers).|
+
+Please take note of how each variable has two separators. If you have more than one token, each one will be separated by a semi-colon. If you only have one token then you will not need an ending semi-colon. So one variable will be `name,value` and multi-value will be: `name1,value1;name2,value2`.
+
+##### **With Steam and Battle Metrics:**
+```yaml
+version: "3.7"
+
+services:
+  discord-bot:
+     image: specker/discordplayercountbot
+     environment:
+       BOT_NAMES: "Bot1;Bot2"
+       BOT_PUBADDRESSES: "127.0.0.1;127.0.0.1"
+       BOT_PORTS: "16261;16262"
+       BOT_DISCORD_TOKENS: "DiscordToken1;DiscordToken2"
+       BOT_UPDATE_TIME: "30"
+       BOT_STATUSES: "1;2"
+       BOT_USENAMETAGS: "false;false"
+       BOT_PROVIDERTYPES: "0;0"
+       BOT_APPLICATION_VARIABLES: "SteamAPIKey,Here;BattleMetricsKey,Here"
+```
+##### **Without Battle Metrics:**
 ```yaml
 version: "3.7"
 
