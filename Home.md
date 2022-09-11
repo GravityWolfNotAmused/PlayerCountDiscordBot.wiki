@@ -1,5 +1,3 @@
-[![Discord Shield](https://discordapp.com/api/guilds/824404335105933382/widget.png?style=shield)](https://discord.gg/meBtwthmmD)
-
 ### Release Information
 ![GitHub release (latest by date)](https://img.shields.io/github/v/release/GravityWolfNotAmused/PlayerCountDiscordBot)
 
@@ -21,5 +19,4 @@ The purpose of this bot is to provide a one-stop shop for hosting many different
 If you wish to download our current stable release, please visit [here](https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/releases/latest).
 
 ### Looking for help?
-
-[Join my discord!](https://discord.gg/meBtwthmmD)
+[![Discord Shield](https://discordapp.com/api/guilds/824404335105933382/widget.png?style=shield)](https://discord.gg/meBtwthmmD)
