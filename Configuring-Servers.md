@@ -1,3 +1,5 @@
+#### Address and Data Providers
+
 After you have added your keys and your bot's token you must add the `botAddress`, this address depends on the data provider you are choosing to use for that server. A data provider is a service in which the bot speaks to get the data required to update its status. 
 
 **The bot has the following data providers:**
