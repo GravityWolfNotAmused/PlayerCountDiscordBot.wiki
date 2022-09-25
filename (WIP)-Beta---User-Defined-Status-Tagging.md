@@ -79,6 +79,11 @@ The common tags are as follows:
 | @Map | Current Server Map | N/A |
 | @GameType | Current Server GameType | N/A |
 
+### Docker
+When using docker, add BOT_STATUSFORMATS to your docker-compose file. These values are still separated by semi-colons. If you don't wish to set a specific format use the value `null`. 
+
+Example: `BOT_STATUSFORMATS: "null;@Players/@MaxPlayers Q: @QueuedPlayers;null;null"`
+
 
 ##### Suggestions
-If you have any suggestions for data that you wish to have as a tag, please suggest it to me in an issue or via discord server.
+If you have any suggestions for data that you wish to have as a tag, please suggest it to me in an issue or via my discord server.
