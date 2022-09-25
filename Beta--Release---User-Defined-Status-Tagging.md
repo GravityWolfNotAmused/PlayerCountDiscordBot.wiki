@@ -1,5 +1,3 @@
-# User Defined Status/Tagging
-
 Everyone wishes to display their player counts, and other information in specific ways. You must add the StatusFormat variable to your bot's settings to enable this ability. If one is not specified or is null I will default to my original format automatically.
 
 Here is an example of a bot that contains StatusFormat:
