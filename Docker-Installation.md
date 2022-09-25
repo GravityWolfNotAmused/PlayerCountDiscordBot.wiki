@@ -67,7 +67,7 @@ Container images are configured with help of those variables.
 | `BOT_DISCORD_TOKENS` | Discord Bots tokens |
 | `BOT_STATUSES` | Discord Bots statuses |
 | `BOT_STATUSFORMATS` | Discord Bots status formats |
-| `BOT_USENAMETAGS` | "TBD" |
+| `BOT_USENAMETAGS` | "Uses name variable as a prefixed status label" |
 | `BOT_PROVIDERTYPES` | Who provides the data for the bot. |
 | `BOT_UPDATE_TIME` | How often bot should refresh |
 | `BOT_APPLICATION_VARIABLES` | Application Variables for all bots |
