@@ -66,6 +66,7 @@ Container images are configured with help of those variables.
 | `BOT_PORTS` | Query ports of gameservers |
 | `BOT_DISCORD_TOKENS` | Discord Bots tokens |
 | `BOT_STATUSES` | Discord Bots statuses |
+| `BOT_STATUSFORMATS` | Discord Bots status formats |
 | `BOT_USENAMETAGS` | "TBD" |
 | `BOT_PROVIDERTYPES` | Who provides the data for the bot. |
 | `BOT_UPDATE_TIME` | How often bot should refresh |
