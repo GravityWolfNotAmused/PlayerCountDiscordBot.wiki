@@ -85,5 +85,5 @@ When using docker, add BOT_STATUSFORMATS to your docker-compose file. These valu
 Example: `BOT_STATUSFORMATS: "null;@Players/@MaxPlayers Q: @QueuedPlayers;null;null"`
 
 
-##### Suggestions
+### Suggestions
 If you have any suggestions for data that you wish to have as a tag, please suggest it to me in an issue or via my discord server.
