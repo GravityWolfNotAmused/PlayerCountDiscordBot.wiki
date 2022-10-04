@@ -1,4 +1,4 @@
-#### Client Dependencies (Must Install)
+#### Dependencies
 ![.Net Core 6](https://img.shields.io/badge/.Net%20Core-6.0-Blue)
 
 **.Net Core 6 Download:** [Here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.8-windows-x64-installer)
