@@ -1,7 +1,7 @@
 # Dependencies
-![.Net Core 6](https://img.shields.io/badge/.Net%20Core-6.0-Blue)
+![.Net Core 9](https://img.shields.io/badge/.Net%20Core-9.0-Blue)
 
-**.Net Core 6 Download:** [Here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-6.0.8-windows-x64-installer)
+**.Net Core 9 Download:** [Here](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-9.0.2-windows-x64-installer)
 
 **Download Latest Release:** [Here](https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/releases/latest)
 
@@ -23,10 +23,10 @@ sudo apt-get update && \
   sudo apt-get install unzip
 
 # Get the project from github
-wget https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/releases/download/1.1.1/playercountbot-latest-2023-05-22-linux64.zip
+wget https://github.com/GravityWolfNotAmused/PlayerCountDiscordBot/releases/download/1.1.4/playercountbot-latest-2025-03-05-linux64.zip
 
 # Unzip the linux version into it's own directory
-unzip playercountbot-latest-2023-05-22-linux64.zip -d playercountbot/
+unzip playercountbot-latest-2025-03-05-linux64.zip -d playercountbot/
 
 # Move to the unzipped directory
 cd ./playercountbot
