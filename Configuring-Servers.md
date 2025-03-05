@@ -26,7 +26,7 @@ The available states that I have are as follows:
 | Streaming | 1 | The user is streaming online |
 | Listening | 2 | The user is listening to a song. |
 | Watching | 3 | The user is watching some form of media. |
-| CustomStatus | 4 | The user has set a customer status. **Do not use. Bots cannot set this, technically.** |
+| CustomStatus | 4 | The user has set a custom status. |
 | Competing | 5 | The user is competing in a game. |
 
 #### Names as labels
